@@ -33,6 +33,8 @@ public class TransportDemo {
         truck.accelerate(250);
         System.out.println("KAMAZ текущая скорость (после попытки 250): " + truck.getCurrentSpeed());
 
+        System.out.println("----------------------------------------");
+
         // Демонстрация Generics
         Vehicle fastest = myGarage.getFastestVehicle();
         System.out.println("Самый быстрый транспорт в гараже: " + fastest.brand + " (" + fastest.maxSpeed + " км/ч)");
